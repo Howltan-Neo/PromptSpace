@@ -1,0 +1,111 @@
+.prompt-poster {
+  --poster-background: #e5efff;
+  --poster-paper: transparent;
+  --poster-ink: #1c3e65;
+  display: grid;
+  aspect-ratio: 5 / 4;
+  min-height: 152px;
+  max-height: 264px;
+  container-type: inline-size;
+  overflow: hidden;
+  border-radius: inherit;
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+  background: var(--poster-background);
+  color: var(--poster-ink);
+}
+.prompt-poster-paper {
+  position: relative;
+  display: grid;
+  align-content: center;
+  min-width: 0;
+  margin: clamp(11px, 5.5cqi, 22px);
+  padding: clamp(11px, 5.5cqi, 24px);
+  background: var(--poster-paper);
+}
+.prompt-poster p {
+  position: relative;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  font-size: clamp(14px, 5.8cqi, 24px);
+  font-weight: 700;
+  line-height: 1.38;
+}
+
+.prompt-poster[data-design="receipt"] {
+  --poster-background: #8eb9f0;
+  --poster-paper: #f8fbff;
+  --poster-ink: #192d49;
+}
+.prompt-poster[data-design="receipt"] .prompt-poster-paper {
+  border-block: 2px dashed #85a5cd;
+  box-shadow: 0 3px 10px rgb(28 62 101 / 18%);
+}
+
+.prompt-poster[data-design="notebook"] {
+  --poster-background: #dbedf5;
+  --poster-paper: #eaf6fa;
+  --poster-ink: #264e71;
+}
+.prompt-poster[data-design="notebook"] .prompt-poster-paper {
+  border: 1px solid #bad4e2;
+  border-inline-start: 5px dotted #a9cadb;
+  border-radius: 7px;
+}
+
+.prompt-poster[data-design="tape"] {
+  --poster-background: #f1d4b2;
+  --poster-paper: #fff7e9;
+  --poster-ink: #57371f;
+}
+.prompt-poster[data-design="tape"] .prompt-poster-paper {
+  margin-block-start: clamp(16px, 7cqi, 25px);
+  border-radius: 5px 13px 5px 5px;
+  box-shadow: 0 4px 12px rgb(87 55 31 / 14%);
+}
+.prompt-poster[data-design="tape"] .prompt-poster-paper::before {
+  position: absolute;
+  inset: -5px auto auto 18%;
+  width: 30%;
+  height: 12px;
+  border-radius: 1px;
+  background: #edc066;
+  transform: rotate(-7deg);
+  content: "";
+}
+
+.prompt-poster[data-design="grid-paper"] {
+  --poster-background: #dceee6;
+  --poster-ink: #234e43;
+}
+.prompt-poster[data-design="grid-paper"] .prompt-poster-paper {
+  border: 1px solid #a9cbbd;
+  background: repeating-linear-gradient(0deg, transparent 0 13px, #c1ddcf 13px 14px),
+    repeating-linear-gradient(90deg, #edf8f3 0 13px, #c1ddcf 13px 14px);
+}
+
+.prompt-poster[data-design="color-block"] {
+  --poster-background: #203956;
+  --poster-paper: #294769;
+  --poster-ink: #fff3cf;
+}
+.prompt-poster[data-design="color-block"] .prompt-poster-paper {
+  border-inline-start: 4px solid #edc963;
+  border-radius: 4px;
+}
+
+.prompt-poster[data-design="editorial"] {
+  --poster-background: #e9e2f2;
+  --poster-paper: #f8f3fb;
+  --poster-ink: #3e3257;
+}
+.prompt-poster[data-design="editorial"] .prompt-poster-paper {
+  border-block: 1px solid #ad9db8;
+  text-align: center;
+}
+@media (max-width: 460px) {
+  .prompt-poster { max-height: 224px; }
+}

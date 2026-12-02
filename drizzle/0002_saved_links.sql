@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS saved_links (
+  owner TEXT NOT NULL, id TEXT NOT NULL, data TEXT NOT NULL,
+  PRIMARY KEY(owner,id)
+);

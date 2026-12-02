@@ -1,0 +1,15 @@
+node_modules/
+dist/
+data/
+.env
+.env.*
+!.env.example
+.openai/local/
+.openai/hosting.json
+.wrangler/
+.venv/
+*.sqlite*
+*.tar.gz
+coverage/
+docs/screenshots/
+__pycache__/

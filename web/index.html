@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="收集、整理和使用你的 AI 资产。">
+  <title>PromptSpace — 你的 AI 资产空间</title>
+  <link rel="icon" type="image/svg+xml" href="/brand/favicon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/theme.css">
+  <link rel="stylesheet" href="/workspace-effects.css">
+  <link rel="stylesheet" href="/gallery.css">
+  <link rel="stylesheet" href="/articles.css">
+  <link rel="stylesheet" href="/bulk-content.css">
+  <link rel="stylesheet" href="/collections.css">
+  <link rel="stylesheet" href="/saved-links.css">
+  <link rel="stylesheet" href="/assistant-panel.css">
+  <link rel="stylesheet" href="/article-review.css">
+  <link rel="stylesheet" href="/agent-launcher.css">
+  <link rel="stylesheet" href="/studio.css">
+  <link rel="stylesheet" href="/prompt-posters.css">
+  <link rel="stylesheet" href="/model-connections.css">
+  <link rel="stylesheet" href="/draft-box.css">
+  <link rel="stylesheet" href="/asset-detail.css">
+  <link rel="stylesheet" href="/composer.css">
+  <link rel="stylesheet" href="/teaching.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.5 14 9l6.5 3L14 15l-2 6.5L9.5 15 3 12l6.5-3L12 2.5Z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-library" viewBox="0 0 24 24"><path d="M4 4.5h4v15H4zM10 4.5h4v15h-4zM17 5l3.5 1-3 13.5-3.5-1z"/></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M4 5h16l1 10v4H3v-4L4 5Z"/><path d="M3 15h5l1.5 2h5L16 15h5"/></symbol>
+    <symbol id="i-review" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 9h8M8 13h3M13 14l2 2 3-4"/></symbol>
+    <symbol id="i-compose" viewBox="0 0 24 24"><path d="M4 6h9M4 12h16M4 18h11M17 4v4M15 6h4"/></symbol>
+    <symbol id="i-nav-explore" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M6 10v10h4m4 0h4V10" fill="none" stroke="#dce8ff" stroke-width="2"/><path d="M10 20v-6h4v6" fill="none" stroke="#ffe356" stroke-width="2"/></symbol>
+    <symbol id="i-nav-library" viewBox="0 0 24 24"><path d="M4 5h16v5H4zM4 14h16v5H4z" fill="none" stroke="#dce8ff" stroke-width="2"/><path d="M8 7.5h2m-2 9h2" fill="none" stroke="#83aaff" stroke-width="2"/><circle cx="16" cy="7.5" r="1.5" fill="#ffe356" stroke="none"/></symbol>
+    <symbol id="i-nav-articles" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4" fill="none" stroke="#dce8ff" stroke-width="2"/><path d="M9 12h6m-6 4h5" fill="none" stroke="#83aaff" stroke-width="2"/></symbol>
+    <symbol id="i-nav-authors" viewBox="0 0 24 24"><circle cx="10" cy="7" r="3.5" fill="none" stroke="#dce8ff" stroke-width="2"/><path d="M3 20v-2a6 6 0 0 1 12 0v2" fill="none" stroke="#dce8ff" stroke-width="2"/><path d="M16 12h6m-3-3v6" fill="none" stroke="#ffe356" stroke-width="2"/></symbol>
+    <symbol id="i-nav-websites" viewBox="0 0 24 24"><path d="M4 4h16v16H4z" fill="none" stroke="#dce8ff" stroke-width="2"/><path d="M4 8h16" fill="none" stroke="#83aaff" stroke-width="2"/><path d="M10 8v9l3-2 3 2V8" fill="none" stroke="#ffe356" stroke-width="2"/></symbol>
+    <symbol id="i-nav-capture" viewBox="0 0 24 24"><path d="M4 4h16v16H4z" fill="none" stroke="#dce8ff" stroke-width="2"/><path d="M4 13h5l1 3h4l1-3h5" fill="none" stroke="#83aaff" stroke-width="2"/><path d="M12 7v4m-2-2 2 2 2-2" fill="none" stroke="#ffe356" stroke-width="2"/></symbol>
+    <symbol id="i-nav-review" viewBox="0 0 24 24"><path d="M8 5h-3v16h14V5h-3M9 3h6v4H9z" fill="none" stroke="#dce8ff" stroke-width="2"/><path d="m8 14 2.5 2.5L16 11" fill="none" stroke="#ffe356" stroke-width="2"/></symbol>
+    <symbol id="i-nav-composer" viewBox="0 0 24 24"><path d="M3 3h5v5H3zM3 16h5v5H3z" fill="none" stroke="#dce8ff" stroke-width="2"/><path d="M8 5.5h3l3 6.5m-6 6.5h3l3-6.5" fill="none" stroke="#83aaff" stroke-width="2"/><path d="m14 12 3-3 3 3-3 3z" fill="none" stroke="#ffe356" stroke-width="2"/></symbol>
+    <symbol id="i-nav-collections" viewBox="0 0 24 24"><path d="M3 6h6l2 2h10v12H3z" fill="none" stroke="#dce8ff" stroke-width="2"/><path d="M6 12h12" fill="none" stroke="#83aaff" stroke-width="2"/><path d="M9 16h6" fill="none" stroke="#ffe356" stroke-width="2"/></symbol>
+    <symbol id="i-nav-models" viewBox="0 0 24 24"><path d="M7 4v5m10-5v5M5 9h14v2a7 7 0 0 1-7 7 7 7 0 0 1-7-7z" fill="none" stroke="#dce8ff" stroke-width="2"/><path d="M12 18v3" fill="none" stroke="#83aaff" stroke-width="2"/><path d="m10 12 2 2 2-2" fill="none" stroke="#ffe356" stroke-width="2"/></symbol>
+    <symbol id="i-nav-settings" viewBox="0 0 24 24"><path d="M10 3h4l.8 2.8 2 .9 2.6-1 2 3.4-1.9 2.1v1.6l1.9 2.1-2 3.4-2.6-1-2 .9L14 21h-4l-.8-2.8-2-.9-2.6 1-2-3.4 1.9-2.1v-1.6L2.6 9.1l2-3.4 2.6 1 2-.9Z" fill="none" stroke="#dce8ff" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="none" stroke="#83aaff" stroke-width="2"/></symbol>
+    <symbol id="i-nav-profile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#83aaff" stroke-width="2"/><circle cx="12" cy="10" r="2.5" fill="#dce8ff" stroke="none"/><path d="M8 17l1-3h6l1 3" fill="none" stroke="#dce8ff" stroke-width="2"/></symbol>
+    <symbol id="i-nav-guest" viewBox="0 0 24 24"><path d="M3 5h18v14H3z" fill="none" stroke="#dce8ff" stroke-width="2"/><path d="m10 9 5 3-5 3z" fill="none" stroke="#ffe356" stroke-width="2"/></symbol>
+    <symbol id="i-nav-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6" fill="none" stroke="#dce8ff" stroke-width="2"/><path d="m14.5 14.5 5 5" fill="none" stroke="#83aaff" stroke-width="2"/></symbol>
+    <symbol id="i-nav-close" viewBox="0 0 24 24"><path d="m5 5 14 14" fill="none" stroke="#dce8ff" stroke-width="2"/><path d="M19 5 5 19" fill="none" stroke="#83aaff" stroke-width="2"/></symbol>
+    <symbol id="i-nav-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="#ffe356" stroke-width="2"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19" fill="none" stroke="#dce8ff" stroke-width="2"/></symbol>
+    <symbol id="i-nav-move-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6" fill="none" stroke="#83aaff" stroke-width="2"/></symbol>
+    <symbol id="i-nav-move-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="#83aaff" stroke-width="2"/></symbol>
+    <symbol id="i-nav-grip" viewBox="0 0 24 24"><circle cx="9" cy="6" r="1.5" fill="#ffe356" stroke="none"/><circle cx="9" cy="12" r="1.5" fill="#ffe356" stroke="none"/><circle cx="9" cy="18" r="1.5" fill="#ffe356" stroke="none"/><circle cx="15" cy="6" r="1.5" fill="#ffe356" stroke="none"/><circle cx="15" cy="12" r="1.5" fill="#ffe356" stroke="none"/><circle cx="15" cy="18" r="1.5" fill="#ffe356" stroke="none"/></symbol>
+    <symbol id="i-studio" viewBox="0 0 24 24">
+      <path d="M9 4H6L2 8v8l4 4h3" fill="none" stroke="#dce8ff" stroke-width="2.5"/>
+      <path d="M15 4h3l4 4v8l-4 4h-3" fill="none" stroke="#83aaff" stroke-width="2.5"/>
+      <path d="m12 8 4 4-4 4-4-4Z" fill="#ffe356" stroke="none"/>
+    </symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.5 5.5h6l2 2h9v11H3.5z"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24">
+      <path d="M9.8 5.3 10.2 2.6h3.6l.4 2.7 2.5 1.5 2.5-1.1 1.9 3.2-2.3 1.6v3l2.3 1.6-1.9 3.2-2.5-1.1-2.5 1.5-.4 2.7h-3.6l-.4-2.7-2.5-1.5-2.5 1.1-1.9-3.2 2.3-1.6v-3L2.9 8.9l1.9-3.2 2.5 1.1Z"/>
+      <circle cx="12" cy="12" r="3.2"/>
+    </symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5.5 20v-1.5a4.5 4.5 0 0 1 4.5-4.5h4a4.5 4.5 0 0 1 4.5 4.5V20"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M5 9a7.5 7.5 0 1 1 1.2 8M5 4.5V9h4.5M12 7.5V12l2.5 1.5"/></symbol>
+    <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h.01M12 10h.01M17 10h.01M8 14h8"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M9 15 15 9M8 18l-1 .9a4 4 0 0 1-5-5.8l4-4a4 4 0 0 1 5.7 0M16 6l1-.9a4 4 0 0 1 5 5.8l-4 4a4 4 0 0 1-5.7 0"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.1M4 12h.1M4 18h.1"/></symbol>
+    <symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M10 9v11"/></symbol>
+    <symbol id="i-columns" viewBox="0 0 24 24"><path d="M4 4h4v16H4zM10 4h4v10h-4zM16 4h4v13h-4z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4ZM13.5 6.5l4 4"/></symbol>
+  </svg>
+  <div class="app-shell">
+    <div id="mobile-nav-backdrop" class="mobile-nav-backdrop" data-action="menu-close" aria-hidden="true" hidden></div>
+    <aside class="sidebar" id="sidebar" aria-label="主导航">
+      <div class="sidebar-header">
+        <a class="brand" href="#explore"><img class="brand-mark" src="/brand/mark.svg" width="38" height="38" alt=""><span><img class="brand-wordmark" src="/brand/wordmark.svg" width="128" height="18" alt="PromptSpace"><small>个人 AI 资产库</small></span></a>
+        <button class="icon-button sidebar-close" type="button" data-action="menu-close" aria-label="收起侧栏"><svg aria-hidden="true"><use href="#i-nav-close"/></svg></button>
+      </div>
+      <button class="search-trigger" type="button" data-action="search" data-teach-target="workspace-search"><svg aria-hidden="true"><use href="#i-nav-search"/></svg><span>搜索你的空间</span><kbd>⌘ K</kbd></button>
+      <div class="sidebar-nav-heading"><p class="nav-label">工作空间</p><button class="sidebar-sort" type="button" aria-pressed="false" disabled>排序</button></div>
+      <div class="sidebar-route-scroll"><nav class="nav-list" aria-label="工作空间">
+        <a href="#explore" data-page="explore"><svg aria-hidden="true"><use href="#i-nav-explore"/></svg>首页</a>
+        <a href="#library" data-page="library"><svg aria-hidden="true"><use href="#i-nav-library"/></svg>资产仓库</a>
+        <a href="#articles" data-page="articles"><svg aria-hidden="true"><use href="#i-nav-articles"/></svg>文章库</a>
+        <a href="#authors" data-page="authors"><svg aria-hidden="true"><use href="#i-nav-authors"/></svg>关注的作者</a>
+        <a href="#websites" data-page="websites"><svg aria-hidden="true"><use href="#i-nav-websites"/></svg>收藏站点</a>
+        <a href="#capture" data-page="capture"><svg aria-hidden="true"><use href="#i-nav-capture"/></svg>草稿箱 <span id="capture-count" class="nav-count"></span></a>
+        <a href="#review" data-page="review"><svg aria-hidden="true"><use href="#i-nav-review"/></svg>审查中心 <span id="review-count" class="nav-count"></span></a>
+        <a href="#composer" data-page="composer"><svg aria-hidden="true"><use href="#i-nav-composer"/></svg>组合工作台</a>
+        <a href="#collections" data-page="collections"><svg aria-hidden="true"><use href="#i-nav-collections"/></svg>合集</a>
+        <a href="#studio" data-page="studio"><svg aria-hidden="true"><use href="#i-studio"/></svg>AI Studio</a>
+        <a href="#models" data-page="models"><svg aria-hidden="true"><use href="#i-nav-models"/></svg>API 连接</a>
+      </nav></div>
+      <div class="sidebar-bottom"><a href="#settings" data-page="settings"><svg aria-hidden="true"><use href="#i-nav-settings"/></svg>设置</a><button type="button" data-action="theme" aria-label="切换深浅色主题"><svg aria-hidden="true"><use href="#i-nav-theme"/></svg></button></div>
+      <a class="workspace-sign" href="#profile" data-page="profile">
+        <span class="workspace-icon" aria-hidden="true"><svg><use href="#i-nav-profile"/></svg><span id="workspace-initial" hidden></span></span>
+        <span class="workspace-account"><span id="workspace-name" dir="auto">我的空间</span><small id="workspace-kind">个人工作区</small></span>
+      </a>
+    </aside>
+    <div class="main-shell">
+      <header class="topbar"><a id="article-back" class="button button-secondary article-back" href="#articles" data-action="back-from-article" hidden><svg aria-hidden="true"><use href="#i-arrow"/></svg><span>返回文章库</span></a><button class="icon-button mobile-menu" type="button" data-action="menu" aria-label="打开导航" aria-controls="sidebar" aria-expanded="false"><svg><use href="#i-menu"/></svg></button><nav class="breadcrumbs" aria-label="面包屑"><a id="page-back" class="icon-button page-back" aria-label="返回上一级"><svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a id="workspace-home" href="#explore" hidden>首页</a><svg id="breadcrumb-separator" aria-hidden="true" hidden><use href="#i-chevron"/></svg><strong id="breadcrumb" aria-current="page">首页</strong></nav><div class="top-actions"><span class="guest-label" hidden>公开演示</span><a class="button button-primary guest-signin" href="/signin-with-chatgpt?return_to=%2F" target="_top" hidden>登录个人空间</a><button class="icon-button top-search" type="button" data-action="search" data-teach-target="workspace-search" aria-label="搜索"><svg><use href="#i-search"/></svg></button><button class="button button-primary" type="button" data-action="new"><svg><use href="#i-plus"/></svg>新建资产</button></div></header>
+      <div class="page-indicators">
+        <div id="page-reading-control" class="reading-control" hidden>
+          <span id="reading-progress" class="reading-progress" role="scrollbar" tabindex="0" aria-label="页面阅读进度" aria-controls="main" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="reading-thumb" aria-hidden="true"></span></span>
+          <button class="icon-button reading-to-top" type="button" aria-label="回到顶部" title="回到顶部"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+      <main id="main" tabindex="-1"><div class="loading initial-loading" role="status"><span class="loading-indicator" aria-hidden="true"></span>正在打开你的空间…</div></main>
+    </div>
+    <aside id="assistant-panel" hidden></aside>
+  </div>
+  <div id="toast" class="toast" popover="manual" hidden><span id="toast-text" role="status" aria-live="polite"></span><button id="toast-action" class="toast-button" type="button" hidden></button></div>
+  <div id="control-tooltip" role="tooltip" popover="manual" hidden></div>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
+  <dialog id="drawer" class="drawer" aria-labelledby="drawer-title">
+    <div id="drawer-scroll"><div id="drawer-content"></div></div>
+    <div id="detail-reading-control" class="reading-control" hidden>
+      <span id="detail-reading-progress" class="reading-progress" role="scrollbar" tabindex="0" aria-label="详情阅读进度" aria-controls="drawer-scroll" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="reading-thumb" aria-hidden="true"></span></span>
+      <button class="icon-button reading-to-top" type="button" aria-label="回到详情顶部" title="回到顶部"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </dialog>
+  <dialog id="search-dialog" class="search-dialog" aria-label="全局搜索"><div id="search-content"></div></dialog>
+</body>
+</html>

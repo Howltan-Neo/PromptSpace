@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "PromptSpace 作者识别助手",
+  "version": "1.4.0",
+  "description": "按需读取指定作者主页或获授权网站的名称和简介。",
+  "permissions": ["scripting"],
+  "host_permissions": ["https://www.xiaohongshu.com/*", "https://xiaohongshu.com/*"],
+  "optional_host_permissions": ["https://*/*"],
+  "background": {"service_worker": "background.js", "type": "module"},
+  "content_scripts": [{
+    "matches": ["http://127.0.0.1/*"],
+    "js": ["bridge.js"],
+    "run_at": "document_start"
+  }]
+}

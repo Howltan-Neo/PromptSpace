@@ -1,0 +1,53 @@
+.directory-page, .directory-suggestions, .directory-group { display: grid; gap: 16px; min-width: 0; }
+.directory-page .page-heading { margin-bottom: 0; }
+.directory-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.directory-toolbar .search-box { flex: 1 1 240px; max-width: 480px; min-width: 0; }
+.directory-tag-filter { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); }
+.directory-tag-filter select { min-height: 44px; max-width: min(220px, 75vw); }
+.directory-filters { margin-block: 0; }
+.directory-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 275px),1fr)); gap: 12px; }
+.directory-grid-compact { grid-template-columns: repeat(auto-fill,minmax(min(100%, 232px),1fr)); }
+.directory-toolbar .directory-view-switch { margin-inline-start: auto; }
+.directory-view-switch button { display: inline-flex; gap: 6px; align-items: center; justify-content: center; width: auto; min-width: 64px; min-height: 44px; padding-inline: 9px; }
+.directory-compact-card .directory-card-head { align-items: center; }
+.directory-compact-card .directory-actions { gap: 4px; }
+.directory-compact-card .directory-actions .button { padding-inline: 8px; }
+.directory-homepages { position: relative; }
+.directory-homepages summary { cursor: pointer; list-style: none; }
+.directory-homepages summary::-webkit-details-marker { display: none; }
+.directory-homepages .directory-platforms { position: absolute; top: calc(100% + 5px); inset-inline-start: 0; z-index: 3; display: grid; width: 154px; padding: 5px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); box-shadow: var(--shadow); }
+.directory-group + .directory-group, .directory-suggestions { margin-top: 24px; }
+.directory-group > h2, .directory-suggestions > h2 { font-size: 17px; }
+.directory-card, .directory-empty { min-width: 0; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.directory-empty { display: grid; gap: 8px; justify-items: start; }
+.directory-empty h2 { font-size: 16px; }
+.directory-empty p, .directory-card-head p, .directory-suggestion p { color: var(--muted); }
+.directory-card { display: flex; flex-direction: column; gap: 12px; overflow-wrap: anywhere; }
+.directory-card-head { display: flex; align-items: flex-start; gap: 12px; }
+.directory-card-head > div { min-width: 0; }
+.directory-card-head h2, .directory-card-head h3, .directory-suggestion h3 { font-size: 16px; line-height: 1.4; }
+.directory-card-head p, .directory-suggestion p { margin-top: 3px; font-size: 13px; }
+.directory-icon { display: grid; flex: 0 0 40px; height: 40px; place-items: center; color: var(--accent); background: var(--accent-soft); border-radius: 8px; }
+.directory-icon svg { width: 20px; height: 20px; }
+.directory-icon > svg, .directory-favicon { grid-area: 1 / 1; }
+.directory-favicon { object-fit: contain; visibility: hidden; }
+.directory-icon[data-icon-ready] .directory-favicon { visibility: visible; }
+.directory-icon[data-icon-ready] > svg { visibility: hidden; }
+.directory-author-icon, .directory-avatar { border-radius: 50%; }
+.directory-avatar { width: 100%; height: 100%; object-fit: cover; }
+.directory-card:has(.directory-author-icon[data-icon-ready]) .directory-avatar-retry { display: none; }
+.directory-platforms, .directory-actions, .directory-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.directory-actions { margin-top: auto; }
+.directory-identify { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.directory-identify .button { min-height: 44px; }
+.directory-identify small { color: var(--muted); }
+.directory-platforms .directory-link { padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; }
+.directory-link { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; color: var(--accent); }
+.directory-title-link span { margin-left: 6px; font-size: 13px; }
+.directory-articles ul { padding-left: 20px; }
+.directory-articles summary { cursor: pointer; color: var(--muted); padding-block: 10px; }
+.directory-articles .text-link { text-align: left; min-height: 44px; }
+.directory-toolbar .search-box, .directory-actions .button, .directory-filters button { min-height: 44px; }
+.directory-tags button { cursor: pointer; min-height: 32px; overflow-wrap: anywhere; max-width: 100%; }
+.directory-tags button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+@media (pointer: coarse) { .directory-tags button { min-height: 44px; } }
